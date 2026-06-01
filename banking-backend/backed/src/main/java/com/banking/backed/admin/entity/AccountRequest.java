@@ -1,4 +1,4 @@
 package com.banking.backed.admin.entity;
 
-public enum AdminRole {
+public class AccountRequest {
 }

@@ -1,9 +1,16 @@
 package com.banking.backed.admin.entity;
 
+import com.banking.backed.admin.enums.Role;
 import jakarta.persistence.*;
+import lombok.*;
 
 @Entity
 @Table(name = "admins")
+@Getter
+@Setter
+@NoArgsConstructor
+@AllArgsConstructor
+@Builder
 public class Admin {
 
     @Id
@@ -25,7 +32,8 @@ public class Admin {
     private String mobileNumber;
 
     @Enumerated(EnumType.STRING)
-    private AdminRole role;
+    @Column(nullable = false)
+    private Role role;
 
-    private Boolean active;
+    private Boolean active = true;
 }
